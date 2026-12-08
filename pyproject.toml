@@ -1,20 +1,18 @@
-```toml
-    [build-system]
-    requires = ["setuptools>=42", "wheel"]
-    build-backend = "setuptools.build_meta"
-    ```
 
-    ```toml
-    [project]
-    name = "give-the-package-name-here" # e.g., `sparseforge`  
-    version = "give-a-version-number-here" # e.g., `0.1.0`
-    description = "what-does-your-package-do?" # e.g., `A package for comparing performance of sparse and dense matrix operations.`
-    authors = [
-        { name = "<Your Name>", email = "<Your Email>" }
-    ]
-    ```  
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
 
-       ```bash
-   python -m build
-   ```
-   
+[project]
+name = "sparseforge"
+version = "0.1.0"
+description = "A package for comparing performance of sparse and dense matrix operations."
+authors = [
+    { name = "Your Name", email = "your.email@example.com" }
+]
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib"
+]
+
