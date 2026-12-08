@@ -219,8 +219,8 @@ if __name__ == "__main__":
 
     for filename in mesh_files:
         if not os.path.isfile(filename):
-        print(f"Downloading {filename}...")
-        urlretrieve('https://github.com/TUDelft-MUDE/source-files/raw/main/file/PA2.2/'+filename, filename)
+            print(f"Downloading {filename}...")
+            urlretrieve('https://github.com/TUDelft-MUDE/source-files/raw/main/file/PA2.2/'+filename, filename)
 
     mesh_utils.plot_meshes(mesh_files)
     results = run_performance_comparison(mesh_files)
